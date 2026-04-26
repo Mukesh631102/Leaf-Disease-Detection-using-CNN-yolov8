@@ -1,0 +1,31 @@
+# Environment
+.venv/
+venv/
+env/
+
+# Datasets and runs
+train/
+test/
+valid/
+data.yaml
+README.dataset.txt
+README.roboflow.txt
+runs/
+
+# Specific files to ignore
+create_notebook.py
+hybrid_model copy.ipynb
+
+# Large model files (avoid GitHub 100MB limit)
+*.h5
+*.pt
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / JS
+frontend/node_modules/
+frontend/dist/
+.DS_Store
